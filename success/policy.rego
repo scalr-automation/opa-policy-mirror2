@@ -1,4 +1,5 @@
 package terraform
 
-default deny = []
-message = "Always passed policy for auto testing"
+            deny["Personal unit sound accept believe check media rest."] {
+                true
+            }
